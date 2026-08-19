@@ -2,7 +2,7 @@
 
 While studying several Qur'an translations/interpretations I learnt about some intriguing numerical properties of the book.  I do not believe these properties change the meaning much or are prerequisite knowledge for anyone studying its message for the purpose of spiritual awakening.  Yet to me these properties where intriguing enough start an effort to replicate them.
 
-In chapter 74 the 30th verse reads "Over it are nineteen", many see this as a hint that nineteen is of special significance to the book.  We can see 1 as the first and 9 as the last number of a decimal system, thereby 1-9 to a decimal system is like alpha-omega to the Greek alphabet.  In the New Testament's book of revelation we find several references to this conjunction of alpha and omega.
+In chapter 74 the 30th verse reads "Over it are nineteen", many see this as a hint that nineteen is of special significance to the book.  We can see 0 as the first and 9 as the last number of a decimal system, thereby 0-9 to a decimal system is like alpha-omega to the Greek alphabet.  In the New Testament's book of revelation we find several references to this conjunction of alpha and omega.
 
 I do not subscribe to all of the claims people make about numeric analyses of the Qur'an.  I do feel some of properties are miraculous, yet I found them often hard to reproduce or ambiguously formulated.  My goal for this project is to make it extremely easy to replicate the analyses by anyone with basic programming skills.  Besides that I think programming languages -- being extremely formal compared to human laguages -- are particularly suitable to formulate the analyses.
 
